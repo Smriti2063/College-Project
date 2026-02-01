@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title> About us PAGE</title>
+        <link rel="stylesheet" href="Aboutus.css">
+    </head>
+    <body>
+
+  <!--Header-->
+  <header>
+        <div class="header-container">
+            <img src="Images/logo.jpg" alt="Logo">
+            
+            <div class="search-container">
+                <input type="text" class="search-box" placeholder="search">
+            </div>
+
+            <!-- Navigation Menu - Links to different pages -->
+         <nav>
+                <a href="Home.html">Home</a>
+                <a href="Product.html">Product</a>
+                <a href="Blog.html">Blog</a>
+                <a href="Research.html">Research</a>
+                <a href="About us.html">About us</a>
+            </nav>
+        </div>
+  </header>
+
+        <!--Main Content-->
+<main class="about-us-body">
+
+    <!-- Our Team Section -->
+    <section class="our-team-section">
+        <h1 class="section-title">Meet Our Team</h1>
+        
+        <div class="team-grid">
+
+            <!-- Team Member 1 -->
+            <div class="team-member">
+                <div class="member-image">
+                    <img src="Teams/roshni.1.jpg" alt="Team Member 1">
+                </div>
+                <div class="member-info">
+                     <p>Name: Roshni Magar </p>
+                    <p>Address: Pokhara</p>
+                    <p>Role: Documentation Specialist</p> 
+                    <p>Skills: Technical Writing and Editing,Documentation Tools(MS Word).</p> 
+                    <p>She makes sure all our project documents are clear and easy to understand. Great at organizing information!</p>
+                </div>              
+            </div>
+
+            <!-- Team Member 2 -->
+            <div class="team-member">
+                <div class="member-image">
+                    <img src="Teams/Samriddhi.1.jpg" alt="Team Member 2">
+                </div>
+                <div class="member-info">
+                    <p>Name: Sambriddhi Baral </p>
+                    <p>Address: Pokhara</p>
+                    <p>Role: Web Developer</p> 
+                    <p>Skills: CSS,HTMLand JavaScript</p>
+                    <p>Handles the product pages and makes everything work smoothly. She's really good at making sites interactive!</p>
+                </div>
+            </div>
+
+            <!-- Team Member 3 -->
+            <div class="team-member">
+                <div class="member-image">
+                    <img src="Teams/Smriti.1.jpg" alt="Team Member 3">
+                </div>
+                <div class="member-info">
+                    <p>Name: Smriti Shrestha </p>
+                    <p>Address: Pokhara</p> 
+                    <p>Role: UI/UX Designer</p>
+                    <p>Skills: CSS,HTML,Wireframing and Visual Design.</p>
+                    <p>Our creative designer who makes wireframes and decides how pages should look. She keeps everything simple and beautiful.</p>
+                </div>
+            </div>
+
+            <!-- Team Member 4 -->
+            <div class="team-member">
+                <div class="member-image">
+                    <img src="Teams/Kritika.1.jpg" alt="Team Member 4">
+                </div>
+                <div class="member-info">
+                    <p>Name: Kritika Napit </p>
+                    <p>Address: Pokhara</p> 
+                    <p>Role: Fronted Developer</p>
+                    <p>Skills: CSS,HTML,JavaScript.</p>
+                    <p>Works on the home page and research sections. Makes sure everything is user-friendly and looks good on all devices.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Feedback Form Section -->
+    <section class="feedback-section">
+        <!-- Container to center and organize the feedback form -->
+        <div class="feedback-container">
+            <!-- Form title/heading -->
+            <h3 class="form-title">Feedback Form</h3>
+            
+            <!-- Feedback form - currently submits to same page, should be updated with actual endpoint -->
+            <form class="feedback-form" action="#" method="POST">
+                <!-- Name input field -->
+                <div class="form-group">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name">
+                </div>
+
+                <!-- Contact number input field -->
+                <div class="form-group">
+                    <label for="contact">Contact:</label>
+                    <input type="tel" id="contact" name="contact">
+                </div>
+
+                <!-- Email input field with built-in validation -->
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email">
+                </div>
+
+                <!-- Message/feedback textarea with 4 rows height -->
+                <div class="form-group">
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="4"></textarea>
+                </div>
+
+                <!-- Submit button to send form data -->
+                <button type="submit" class="submit-btn">Submit</button>
+            </form>
+        </div>
+    </section>
+</main>
+
+      <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <!-- About us section in footer -->
+            <div class="footer-section">
+                <h3>About us</h3>
+                <p>"GREvo in Chipledhunga,Pokhara is your go to destination for green products🌱.</p>
+      <P> We offer our products at reasonable price🌿.</P>
+      <p> Visit us today for sustainable products!" </p>
+            </div>
+
+            <!-- Quick navigation links in footer -->
+            <div class="footer-section">
+                <h3>Links</h3>
+                <ul>
+        <li><a href="Home.html">Home</a></li>
+        <li><a href="Product.html">Product</a></li>
+        <li><a href="Blog.html">Blog</a></li>
+        <li><a href="Research.html">Research</a></li>
+        <li><a href="About us.html">About Us</a></li>
+      </ul>
+            </div>
+
+            <!-- Contact information section -->
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <ul>
+        <li><a href="mailto:grevo2026@gmail.com">Email Us (via default app)</a></li>
+        <p>Contact:+977-9841066613</p>
+      </ul>
+            </div>
+        </div>
+    </footer>
+    
+    <script>
+    document.querySelector('.feedback-form').addEventListener('submit', function(e) {
+        e.preventDefault(); // Prevents page reload
+        
+        // Get all input fields
+        const name = document.getElementById('name').value.trim();
+        const contact = document.getElementById('contact').value.trim();
+        const email = document.getElementById('email').value.trim();
+        const message = document.getElementById('message').value.trim();
+        
+        // Check if any field is empty
+        if (!name || !contact || !email || !message) {
+            alert('Please fill in all required fields!');
+            return; // Stop here
+        }
+        
+        // If all fields are filled, show thank you alert
+        alert('Thank you for your feedback!');
+        
+        // Reset the form
+        this.reset();
+    });
+</script>
+</body>
+</html>
+
+

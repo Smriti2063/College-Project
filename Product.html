@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Page</title>
+  <link rel="stylesheet" href="Product.css">
+
+  <style>
+    /* Product grid container - creates a 3-column layout for displaying products */
+    .container {
+      display: grid;
+      grid-template-columns: auto auto auto;
+      background-color: white;
+      padding: 10px;
+      gap: 10px;
+    }
+    /* Individual product card styling */
+    .container > div {
+      background-color: white;
+      padding: 10px;
+      font-size: 18px;
+      text-align: center;
+    }
+
+   /* Makes product images responsive - they won't exceed their container width */
+    .container img {
+      max-width: 100%;
+      height: auto;
+    }
+
+    /*Add to Cart button styling with green background */
+    button {
+      margin-top: 10px;
+      padding: 8px 16px;
+      font-size: 16px;
+      background-color: hsla(111, 91%, 48%, 0.914);
+      color: rgb(14, 14, 14);
+      border: black;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+    button:hover {
+      background-color: rgb(156, 69, 18);
+    }
+  </style>
+</head>  
+
+
+<body>
+  <!-- Header  Section-->
+    <header>
+        <div class="header-container">
+            <img src="Images/logo.jpg" alt="Logo">
+            
+            <div class="search-container">
+                <input type="text" class="search-box" placeholder="search">
+            </div>
+
+            <!-- Navigation Menu - Links to different pages -->
+            <nav>
+                <a href="Home.html">Home</a>
+                <a href="Product.html">Product</a>
+                <a href="Blog.html">Blog</a>
+                <a href="Research.html">Research</a>
+                <a href="About us.html">About us</a>
+            </nav>
+        </div>
+    </header>
+    
+    <!-- Product Title -->
+    <div class="product-title-section">
+        <div class="product-badge">PRODUCTS</div>
+    </div>
+
+    <!--Main Content-->
+  <br>
+  <div class="container">
+    <div>
+      <!-- Product 1: Bamboo Cutting Board -->
+      <img src="Products/product1.png" alt="">
+      <p>Bamboo Cutting board  <br> Rs 500</p>
+      <button onclick="addToCart('Bamboo Cutting board')">Add to Cart</button>
+    </div>
+
+    <!-- Product 2: Reusable Silicon Food Bags - ON SALE -->
+    <div>
+      <img src="Products/product2.jpg" alt="">
+      <p>Resusable silicon food bags <br>
+       <span style="text-decoration: line-through; color: gray;">Rs 150</span>
+          <span style="color: green; font-weight: bold;">Rs 100</span>
+      </p>
+      <button onclick="addToCart('Resusable silicon food bags')">Add to Cart</button>
+    </div>
+
+    <!-- Product 3: Stainless Steel Straws -->
+    <div>
+      <img src="Products/product3.jpg" alt="">
+      <p> Stainless steel straws<br> Rs 100</p>
+      <button onclick="addToCart('Stainless steel straws')">Add to Cart</button>
+    </div>
+
+    <!-- Product 4: Compostable Trash Bags -->
+    <div>
+      <img src="Products/product4.jpg" alt="">
+      <p>compostable Trash bag. <br> Rs 900</p>
+      <button onclick="addToCart('compostable Trash bag.')">Add to Cart</button>
+    </div>
+
+    <!-- Product 5: Bamboo Utensils Set -->
+    <div>
+      <img src="Products/product5.png" alt="">
+      <p>Bamboo Utensils Set. <br> Rs 2499</p>
+      <button onclick="addToCart('Bamboo Utensils Set.')">Add to Cart</button>
+    </div>
+
+    <!-- Product 6: Eco-Friendly Dish Brushes - ON SALE -->
+    <div>
+      <img src="Products/product6.png" alt="">
+      <p>Eco friendly Dish Brushes <br> 
+      <span style="text-decoration: line-through; color: gray;">Rs 300</span>
+          <span style="color: green; font-weight: bold;">Rs 220</span>  
+      </p>
+      <button onclick="addToCart('Eco friendly Dish Brushes')">Add to Cart</button>
+    </div>
+
+    <!-- Product 7: Recycled Paper Napkins - ON SALE -->
+    <div>
+      <img src="Products/product7.png" alt="">
+      <p>Recycle paper napkin<br>
+        <span style="text-decoration: line-through; color: gray;">Rs 999</span>
+          <span style="color: green; font-weight: bold;">Rs 900</span>  
+      </p>
+      <button onclick="addToCart('Recycle paper napkin')">Add to Cart</button>
+    </div>
+
+    <!-- Product 8: Ceramic or Glass Cookware -->
+    <div>
+      <img src="Products/product8.png  " alt="">
+      <p>Ceramic or Glass cookware<br> Rs 1500</p>
+      <button onclick="addToCart('Ceramic or Glass cookware')">Add to Cart</button>
+    </div>
+
+    <!-- Product 9: Reusable Shopping Bags -->
+    <div>
+      <img src="Products/product9.png" alt="">
+      <p>Reusable shopping bags<br> Rs 180</p>
+      <button onclick="addToCart('Reusable shopping bags')">Add to Cart</button>
+    </div>
+
+    <!-- Product 10: Plant-Based Sponges - ON SALE -->
+      <div>
+        <img src="Products/product10.png" alt="">
+        <p>Plant based sponges<br>
+          <span style="text-decoration: line-through; color: gray;">Rs 499</span>
+          <span style="color: green; font-weight: bold;">Rs 399</span>
+        </p>
+        <button onclick="addToCart('Plant based sponges')">Add to Cart</button>
+      </div>
+
+      <!-- Product 11: Organic Cotton Dish Towels -->
+      <div>
+        <img src="Products/product11.png" alt="">
+        <p>Organic cotton Dish Towels <br> Rs 1000</p>
+        <button onclick="addToCart('Organic cotton Dish Towels')">Add to Cart</button>
+      </div>
+
+      <!-- Product 12: Bamboo Bottle - ON SALE -->
+      <div>
+        <img src="Products/product12.jpg" alt="">
+        <p>Bamboo bottle<br>
+          <span style="text-decoration: line-through; color: gray;">Rs 1999</span>
+          <span style="color: green; font-weight: bold;">Rs 1600</span>
+        </p>
+        <button onclick="addToCart('Bamboo bottle')">Add to Cart</button>
+      </div>
+
+      <!-- Product 13: Beeswax Food Wraps -->
+      <div>
+        <img src="Products/product13.png" alt="">
+        <p>Beeswax Food Wraps<br> Rs 999</p>
+        <button onclick="addToCart('Beeswax Food Wraps')">Add to Cart</button>
+      </div>
+
+      <!-- Product 14: Reusable Produce & Bulk Bags -->
+      <div>
+        <img src="Products/product14.png" alt="">
+        <p>Reusable Produce & Bulk Bags<br> Rs 799</p>
+        <button onclick="addToCart('Reusable Produce & Bulk Bags')">Add to Cart</button>
+      </div>
+
+      <!-- Product 15: Silicone Baking Mats -->
+      <div>
+        <img src="Products/product15.png" alt="">
+        <p> Silicone Baking Mats <br> Rs 999</p>
+        <button onclick="addToCart('Nike vapor')">Silicone Baking Mats</button>
+      </div>
+    
+  </div>
+  
+
+  <script>
+
+    //Shopping cart array - stores all items added to cart
+  let cart = [];
+
+  //Function that runs when "Add to Cart" button is clicked
+  function addToCart(productName) {
+
+    // Object containing all product prices
+    const prices = {
+      'Bamboo Cutting board': 600,
+      'Resusable silicon food bags': 100,
+      'Stainless steel straws': 699,
+      'Compostable Trash bag.': 900,
+      'Bamboo Utensils Set.': 2499,
+      'Eco friendly Dish Brushes': 220,
+      'Recycle paper napkin' : 900,
+      'Ceramic or Glass cookware':1500,
+      'Reusable shopping bags':180,
+      'Plant based sponges':399,
+      'Organic cotton Dish Towels':1000,
+      'Bamboo bottle':1600,
+      'Beeswax Food Wraps':999,
+      'Reusable Produce & Bulk Bags':799,
+      'Silicone Baking Mats':999
+    };
+    
+    //Get the price for the selected product (defaults to 0 if not found)
+    const price = prices[productName] || 0;
+    
+    // Add the product to the cart array with name, price, and quantity
+    cart.push({ name: productName, price: price, quantity: 1 });
+    
+    // Display the confirmation popup
+    showPopup(productName, price);
+  }
+
+  //Function to display the popup notification when item is added to cart
+  function showPopup(productName, price) {
+    const popup = document.getElementById('cartPopup');
+    document.getElementById('popupProductName').textContent = productName;
+    document.getElementById('popupPrice').textContent = price;
+    popup.style.display = 'flex';
+  }
+
+  //Function to close/hide the popup
+  function closePopup() {
+    document.getElementById('cartPopup').style.display = 'none';
+  }
+
+  //Function to view cart contents (currently just shows alert with item count)
+  function viewCart() {
+    alert('Cart has ' + cart.length + ' items');
+    closePopup();
+  }
+</script>
+
+  <!-- Footer Section -->
+    <footer>
+        <div class="footer-container">
+
+          <!-- About us section in footer -->
+            <div class="footer-section">
+                <h3>About us</h3>
+                <p>"GREvo in Chipledhunga,Pokhara is your go to destination for green products🌱.</p>
+      <P> We offer our products at reasonable price🌿.</P>
+      <p> Visit us today for sustainable products!" </p>
+            </div>
+
+            <!-- Quick navigation links in footer -->
+            <div class="footer-section">
+                <h3>Links</h3>
+                <ul>
+        <li><a href="Home.html">Home</a></li>
+        <li><a href="Product.html">Product</a></li>
+        <li><a href="Blog.html">Blog</a></li>
+        <li><a href="Research.html">Research</a></li>
+        <li><a href="About us.html">About Us</a></li>
+      </ul>
+            </div>
+
+            <!-- Contact information section -->
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <ul>
+        <li><a href="mailto:grevo2026@gmail.com">Email Us (via default app)</a></li>
+        <p>Contact:+977-9841066613</p>
+      </ul>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Popup Modal - Shows when user adds item to cart -->
+<div id="cartPopup" class="popup-overlay">
+  <div class="popup-box">
+
+    <!-- Popup Header with checkmark and title -->
+    <div class="popup-header">
+      <span class="checkmark">✅</span>
+      <h3>Added to Cart</h3>
+    </div>
+    <!-- Popup Content showing product details -->
+    <div class="popup-content">
+      <p class="product-name" id="popupProductName"></p>
+      <p class="product-details">Quantity: <strong>1</strong></p>
+      <p class="product-details">Price: <strong>Rs. <span id="popupPrice"></span></strong></p>
+    </div>
+    <!-- Popup Action Buttons -->
+    <div class="popup-buttons">
+      <button class="btn-view-cart" onclick="viewCart()">View Cart</button>
+      <button class="btn-continue" onclick="closePopup()">Continue Shopping</button>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
