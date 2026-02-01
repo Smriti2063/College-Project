@@ -1,0 +1,166 @@
+/* Remove default browser spacing and set consistent box sizing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Main body styling - Sets default font, background color, and line spacing */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f9fafb;
+    line-height: 1.6;
+}
+
+/* Header Styles */
+header {
+    background: linear-gradient(to right, #1b5e20, #a5d6a7);
+    border-bottom: 1px solid #e5e7eb;
+    padding: 1rem 2rem;
+}
+
+/*Header container - Centers content and creates flexible layout */
+.header-container {
+    max-width: 1280px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+}
+
+/* Logo text styling - Makes it bold and white */
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: white;
+}
+
+.search-container {
+    flex: 1;
+    max-width: 600px;
+}
+
+/* Search input box styling - Rounded box with search icon inside */
+.search-box {
+    width: 100%;
+    padding: 0.6rem 1rem 0.6rem 2.5rem;
+    border: 1px solid #d1d5db;
+    border-radius: 50px;
+    font-size: 0.95rem;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='%239ca3af' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='11' cy='11' r='8'%3E%3C/circle%3E%3Cpath d='m21 21-4.35-4.35'%3E%3C/path%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: 12px center;
+}
+
+.search-box:focus {
+    outline: none;
+    border-color: #3b82f6;
+}
+
+/*Navigation menu link styling */
+nav a {
+  margin-left: 15px;
+  text-decoration: none;
+  color: #fff;
+  cursor: pointer;
+}
+nav a:hover {
+  font-weight: bold;   /* bold when hovered */
+  color: black;      
+}
+
+/*Main content area with two-column layout */
+.main {
+  display: flex;
+  padding: 40px;
+  gap: 40px;
+}
+
+.text-section {
+  flex: 1;
+}
+
+.text-section h1 {
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.text-section button {
+  margin-top: 15px;
+  padding: 8px 15px;
+}
+
+/*Right image gallery section with grid layout */
+.image-section {
+  flex: 1;
+  border: 2px solid #ccc;
+  padding: 20px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+/*Individual product image styling */
+.image-box {
+  height: 120px;
+  border: 2px solid #000;
+  position: relative;
+}
+
+.image-box {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  border: 2px solid #000;
+}
+
+/*Horizontal divider line (currently unused) */
+.image-box::before {
+  width: 100%;
+  height: 2px;
+  top: 50%;
+}
+
+/*Vertical divider line (currently unused) */
+.image-box::after {
+  height: 100%;
+  width: 2px;
+  left: 50%;
+}
+
+/* Footer */
+footer {
+    background: linear-gradient(to right, #1b5e20, #a5d6a7);
+    border-top: 1px solid #d1d5db;
+    padding: 2rem;
+}
+
+/*Footer content grid layout */
+.footer-container {
+    max-width: 1280px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+/*Footer section headings */
+.footer-section h3 {
+    font-size: 1.1rem;
+    margin-bottom: 0.75rem;
+    color: white;
+}
+
+.footer-section p {
+    font-size: 0.875rem;
+    color: #f0f0f0;
+    line-height: 1.6;
+}
+
+/*Keep footer fixed at bottom of page */
+footer {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+}
